@@ -1,0 +1,379 @@
+Device: mps
+Held-out test crops: 256
+JPEG Q1: payload 0.281 bpp, file 1.501 bpp, 21.11 dB, SSIM 0.5598
+JPEG Q10: payload 0.534 bpp, file 1.755 bpp, 26.79 dB, SSIM 0.7651
+JPEG Q20: payload 0.818 bpp, file 2.039 bpp, 29.48 dB, SSIM 0.8325
+JPEG Q30: payload 1.062 bpp, file 2.283 bpp, 30.86 dB, SSIM 0.8640
+JPEG Q50: payload 1.458 bpp, file 2.679 bpp, 32.46 dB, SSIM 0.8954
+JPEG Q70: payload 1.976 bpp, file 3.197 bpp, 34.12 dB, SSIM 0.9192
+JPEG Q90: payload 3.748 bpp, file 4.968 bpp, 37.47 dB, SSIM 0.9563
+
+rate_weight | lambda=0
+Continuous warmup 1/8: training MSE=0.03651
+Continuous warmup 2/8: training MSE=0.01066
+Continuous warmup 3/8: training MSE=0.00673
+Continuous warmup 4/8: training MSE=0.00355
+Continuous warmup 5/8: training MSE=0.00246
+Continuous warmup 6/8: training MSE=0.00233
+Continuous warmup 7/8: training MSE=0.00207
+Continuous warmup 8/8: training MSE=0.00188
+Epoch 1/40: train=0.00294, hard val PSNR=27.95, SSIM=0.8647, estimated bpp=2.0000
+Epoch 2/40: train=0.00200, hard val PSNR=28.31, SSIM=0.8667, estimated bpp=2.0000
+Epoch 3/40: train=0.00186, hard val PSNR=28.56, SSIM=0.8725, estimated bpp=2.0000
+Epoch 4/40: train=0.00174, hard val PSNR=28.82, SSIM=0.8776, estimated bpp=2.0000
+Epoch 5/40: train=0.00163, hard val PSNR=29.03, SSIM=0.8788, estimated bpp=2.0000
+Epoch 6/40: train=0.00158, hard val PSNR=29.19, SSIM=0.8829, estimated bpp=2.0000
+Epoch 7/40: train=0.00152, hard val PSNR=29.37, SSIM=0.8831, estimated bpp=2.0000
+Epoch 8/40: train=0.00149, hard val PSNR=29.48, SSIM=0.8859, estimated bpp=2.0000
+Epoch 9/40: train=0.00144, hard val PSNR=29.66, SSIM=0.8876, estimated bpp=2.0000
+Epoch 10/40: train=0.00138, hard val PSNR=29.75, SSIM=0.8883, estimated bpp=2.0000
+Epoch 11/40: train=0.00133, hard val PSNR=30.01, SSIM=0.8904, estimated bpp=2.0000
+Epoch 12/40: train=0.00130, hard val PSNR=29.95, SSIM=0.8903, estimated bpp=2.0000
+Epoch 13/40: train=0.00130, hard val PSNR=30.13, SSIM=0.8918, estimated bpp=2.0000
+Epoch 14/40: train=0.00127, hard val PSNR=30.27, SSIM=0.8937, estimated bpp=2.0000
+Epoch 15/40: train=0.00119, hard val PSNR=30.34, SSIM=0.8952, estimated bpp=2.0000
+Epoch 16/40: train=0.00118, hard val PSNR=30.49, SSIM=0.8954, estimated bpp=2.0000
+Epoch 17/40: train=0.00116, hard val PSNR=30.60, SSIM=0.8971, estimated bpp=2.0000
+Epoch 18/40: train=0.00113, hard val PSNR=30.55, SSIM=0.8985, estimated bpp=2.0000
+Epoch 19/40: train=0.00110, hard val PSNR=30.67, SSIM=0.8981, estimated bpp=2.0000
+Epoch 20/40: train=0.00110, hard val PSNR=30.81, SSIM=0.8996, estimated bpp=2.0000
+Epoch 21/40: train=0.00107, hard val PSNR=30.37, SSIM=0.8996, estimated bpp=2.0000
+Epoch 22/40: train=0.00110, hard val PSNR=30.64, SSIM=0.9008, estimated bpp=2.0000
+Epoch 23/40: train=0.00108, hard val PSNR=30.93, SSIM=0.9017, estimated bpp=2.0000
+Epoch 24/40: train=0.00106, hard val PSNR=30.98, SSIM=0.9025, estimated bpp=2.0000
+Epoch 25/40: train=0.00102, hard val PSNR=31.11, SSIM=0.9036, estimated bpp=2.0000
+Epoch 26/40: train=0.00105, hard val PSNR=31.18, SSIM=0.9043, estimated bpp=2.0000
+Epoch 27/40: train=0.00102, hard val PSNR=31.26, SSIM=0.9051, estimated bpp=2.0000
+Epoch 28/40: train=0.00097, hard val PSNR=31.28, SSIM=0.9066, estimated bpp=2.0000
+Epoch 29/40: train=0.00098, hard val PSNR=31.05, SSIM=0.9062, estimated bpp=2.0000
+Epoch 30/40: train=0.00100, hard val PSNR=31.39, SSIM=0.9069, estimated bpp=2.0000
+Epoch 31/40: train=0.00099, hard val PSNR=31.13, SSIM=0.9074, estimated bpp=2.0000
+Epoch 32/40: train=0.00098, hard val PSNR=31.40, SSIM=0.9082, estimated bpp=2.0000
+Epoch 33/40: train=0.00097, hard val PSNR=31.25, SSIM=0.9089, estimated bpp=2.0000
+Epoch 34/40: train=0.00100, hard val PSNR=31.05, SSIM=0.9083, estimated bpp=2.0000
+Epoch 35/40: train=0.00096, hard val PSNR=31.23, SSIM=0.9084, estimated bpp=2.0000
+Epoch 36/40: train=0.00094, hard val PSNR=31.50, SSIM=0.9101, estimated bpp=2.0000
+Epoch 37/40: train=0.00093, hard val PSNR=31.60, SSIM=0.9107, estimated bpp=2.0000
+Epoch 38/40: train=0.00093, hard val PSNR=31.56, SSIM=0.9109, estimated bpp=2.0000
+Epoch 39/40: train=0.00093, hard val PSNR=31.67, SSIM=0.9112, estimated bpp=2.0000
+Epoch 40/40: train=0.00090, hard val PSNR=31.64, SSIM=0.9121, estimated bpp=2.0000
+Run resources: {'device': 'mps', 'training_seconds': 127.98870766721666, 'parameter_count': 195987, 'peak_allocated_gpu_mib': None}
+  payload 1.117 bpp, file 1.429 bpp, 31.68 dB, SSIM 0.9116, 238 of 256 codewords used
+
+rate_weight | lambda=0.0001
+Continuous warmup 1/8: training MSE=0.03651
+Continuous warmup 2/8: training MSE=0.01066
+Continuous warmup 3/8: training MSE=0.00673
+Continuous warmup 4/8: training MSE=0.00355
+Continuous warmup 5/8: training MSE=0.00246
+Continuous warmup 6/8: training MSE=0.00233
+Continuous warmup 7/8: training MSE=0.00207
+Continuous warmup 8/8: training MSE=0.00188
+Epoch 1/40: train=0.00314, hard val PSNR=27.95, SSIM=0.8647, estimated bpp=1.9991
+Epoch 2/40: train=0.00220, hard val PSNR=28.31, SSIM=0.8666, estimated bpp=1.9980
+Epoch 3/40: train=0.00206, hard val PSNR=28.56, SSIM=0.8725, estimated bpp=1.9968
+Epoch 4/40: train=0.00194, hard val PSNR=28.82, SSIM=0.8776, estimated bpp=1.9960
+Epoch 5/40: train=0.00183, hard val PSNR=29.03, SSIM=0.8788, estimated bpp=1.9947
+Epoch 6/40: train=0.00178, hard val PSNR=29.19, SSIM=0.8829, estimated bpp=1.9936
+Epoch 7/40: train=0.00172, hard val PSNR=29.37, SSIM=0.8831, estimated bpp=1.9926
+Epoch 8/40: train=0.00169, hard val PSNR=29.49, SSIM=0.8859, estimated bpp=1.9916
+Epoch 9/40: train=0.00164, hard val PSNR=29.67, SSIM=0.8876, estimated bpp=1.9902
+Epoch 10/40: train=0.00158, hard val PSNR=29.77, SSIM=0.8884, estimated bpp=1.9887
+Epoch 11/40: train=0.00153, hard val PSNR=30.00, SSIM=0.8904, estimated bpp=1.9872
+Epoch 12/40: train=0.00150, hard val PSNR=29.96, SSIM=0.8904, estimated bpp=1.9850
+Epoch 13/40: train=0.00150, hard val PSNR=30.11, SSIM=0.8918, estimated bpp=1.9843
+Epoch 14/40: train=0.00147, hard val PSNR=30.28, SSIM=0.8938, estimated bpp=1.9818
+Epoch 15/40: train=0.00139, hard val PSNR=30.33, SSIM=0.8951, estimated bpp=1.9805
+Epoch 16/40: train=0.00138, hard val PSNR=30.51, SSIM=0.8954, estimated bpp=1.9788
+Epoch 17/40: train=0.00136, hard val PSNR=30.60, SSIM=0.8964, estimated bpp=1.9766
+Epoch 18/40: train=0.00133, hard val PSNR=30.62, SSIM=0.8983, estimated bpp=1.9753
+Epoch 19/40: train=0.00130, hard val PSNR=30.75, SSIM=0.8992, estimated bpp=1.9740
+Epoch 20/40: train=0.00129, hard val PSNR=30.83, SSIM=0.8995, estimated bpp=1.9728
+Epoch 21/40: train=0.00127, hard val PSNR=30.22, SSIM=0.8990, estimated bpp=1.9728
+Epoch 22/40: train=0.00130, hard val PSNR=30.77, SSIM=0.9008, estimated bpp=1.9684
+Epoch 23/40: train=0.00127, hard val PSNR=30.95, SSIM=0.9019, estimated bpp=1.9679
+Epoch 24/40: train=0.00125, hard val PSNR=30.82, SSIM=0.9028, estimated bpp=1.9644
+Epoch 25/40: train=0.00123, hard val PSNR=31.10, SSIM=0.9037, estimated bpp=1.9638
+Epoch 26/40: train=0.00125, hard val PSNR=31.16, SSIM=0.9043, estimated bpp=1.9627
+Epoch 27/40: train=0.00122, hard val PSNR=31.28, SSIM=0.9050, estimated bpp=1.9625
+Epoch 28/40: train=0.00117, hard val PSNR=31.25, SSIM=0.9064, estimated bpp=1.9602
+Epoch 29/40: train=0.00118, hard val PSNR=31.06, SSIM=0.9057, estimated bpp=1.9598
+Epoch 30/40: train=0.00121, hard val PSNR=31.35, SSIM=0.9067, estimated bpp=1.9584
+Epoch 31/40: train=0.00118, hard val PSNR=31.34, SSIM=0.9076, estimated bpp=1.9546
+Epoch 32/40: train=0.00117, hard val PSNR=31.36, SSIM=0.9077, estimated bpp=1.9558
+Epoch 33/40: train=0.00116, hard val PSNR=31.32, SSIM=0.9085, estimated bpp=1.9517
+Epoch 34/40: train=0.00119, hard val PSNR=31.04, SSIM=0.9082, estimated bpp=1.9529
+Epoch 35/40: train=0.00115, hard val PSNR=31.38, SSIM=0.9083, estimated bpp=1.9492
+Epoch 36/40: train=0.00113, hard val PSNR=31.58, SSIM=0.9097, estimated bpp=1.9501
+Epoch 37/40: train=0.00113, hard val PSNR=31.61, SSIM=0.9106, estimated bpp=1.9480
+Epoch 38/40: train=0.00113, hard val PSNR=31.59, SSIM=0.9108, estimated bpp=1.9460
+Epoch 39/40: train=0.00112, hard val PSNR=31.65, SSIM=0.9113, estimated bpp=1.9457
+Epoch 40/40: train=0.00109, hard val PSNR=31.68, SSIM=0.9122, estimated bpp=1.9448
+Run resources: {'device': 'mps', 'training_seconds': 138.63956287503242, 'parameter_count': 195987, 'peak_allocated_gpu_mib': None}
+  payload 1.098 bpp, file 1.410 bpp, 31.63 dB, SSIM 0.9119, 236 of 256 codewords used
+
+rate_weight | lambda=0.001
+Continuous warmup 1/8: training MSE=0.03651
+Continuous warmup 2/8: training MSE=0.01066
+Continuous warmup 3/8: training MSE=0.00673
+Continuous warmup 4/8: training MSE=0.00355
+Continuous warmup 5/8: training MSE=0.00246
+Continuous warmup 6/8: training MSE=0.00233
+Continuous warmup 7/8: training MSE=0.00207
+Continuous warmup 8/8: training MSE=0.00188
+Epoch 1/40: train=0.00494, hard val PSNR=27.95, SSIM=0.8647, estimated bpp=1.9991
+Epoch 2/40: train=0.00400, hard val PSNR=28.31, SSIM=0.8667, estimated bpp=1.9979
+Epoch 3/40: train=0.00386, hard val PSNR=28.56, SSIM=0.8724, estimated bpp=1.9965
+Epoch 4/40: train=0.00373, hard val PSNR=28.82, SSIM=0.8775, estimated bpp=1.9956
+Epoch 5/40: train=0.00363, hard val PSNR=29.02, SSIM=0.8786, estimated bpp=1.9940
+Epoch 6/40: train=0.00357, hard val PSNR=29.18, SSIM=0.8827, estimated bpp=1.9929
+Epoch 7/40: train=0.00352, hard val PSNR=29.36, SSIM=0.8831, estimated bpp=1.9914
+Epoch 8/40: train=0.00348, hard val PSNR=29.54, SSIM=0.8859, estimated bpp=1.9900
+Epoch 9/40: train=0.00343, hard val PSNR=29.67, SSIM=0.8879, estimated bpp=1.9885
+Epoch 10/40: train=0.00337, hard val PSNR=29.82, SSIM=0.8886, estimated bpp=1.9865
+Epoch 11/40: train=0.00331, hard val PSNR=30.02, SSIM=0.8904, estimated bpp=1.9843
+Epoch 12/40: train=0.00329, hard val PSNR=29.97, SSIM=0.8910, estimated bpp=1.9818
+Epoch 13/40: train=0.00327, hard val PSNR=30.18, SSIM=0.8926, estimated bpp=1.9806
+Epoch 14/40: train=0.00325, hard val PSNR=30.21, SSIM=0.8942, estimated bpp=1.9776
+Epoch 15/40: train=0.00317, hard val PSNR=30.24, SSIM=0.8952, estimated bpp=1.9760
+Epoch 16/40: train=0.00316, hard val PSNR=30.51, SSIM=0.8957, estimated bpp=1.9735
+Epoch 17/40: train=0.00313, hard val PSNR=30.60, SSIM=0.8965, estimated bpp=1.9708
+Epoch 18/40: train=0.00310, hard val PSNR=30.66, SSIM=0.8983, estimated bpp=1.9689
+Epoch 19/40: train=0.00308, hard val PSNR=30.76, SSIM=0.8991, estimated bpp=1.9669
+Epoch 20/40: train=0.00306, hard val PSNR=30.78, SSIM=0.9002, estimated bpp=1.9645
+Epoch 21/40: train=0.00305, hard val PSNR=30.90, SSIM=0.9007, estimated bpp=1.9627
+Epoch 22/40: train=0.00305, hard val PSNR=30.79, SSIM=0.9005, estimated bpp=1.9588
+Epoch 23/40: train=0.00303, hard val PSNR=30.96, SSIM=0.9019, estimated bpp=1.9575
+Epoch 24/40: train=0.00303, hard val PSNR=30.85, SSIM=0.9018, estimated bpp=1.9537
+Epoch 25/40: train=0.00299, hard val PSNR=30.91, SSIM=0.9029, estimated bpp=1.9530
+Epoch 26/40: train=0.00301, hard val PSNR=31.11, SSIM=0.9042, estimated bpp=1.9503
+Epoch 27/40: train=0.00299, hard val PSNR=31.03, SSIM=0.9043, estimated bpp=1.9492
+Epoch 28/40: train=0.00293, hard val PSNR=31.21, SSIM=0.9052, estimated bpp=1.9464
+Epoch 29/40: train=0.00294, hard val PSNR=31.23, SSIM=0.9055, estimated bpp=1.9430
+Epoch 30/40: train=0.00297, hard val PSNR=31.29, SSIM=0.9063, estimated bpp=1.9427
+Epoch 31/40: train=0.00293, hard val PSNR=31.33, SSIM=0.9070, estimated bpp=1.9387
+Epoch 32/40: train=0.00292, hard val PSNR=31.35, SSIM=0.9073, estimated bpp=1.9378
+Epoch 33/40: train=0.00290, hard val PSNR=31.28, SSIM=0.9076, estimated bpp=1.9335
+Epoch 34/40: train=0.00295, hard val PSNR=31.03, SSIM=0.9072, estimated bpp=1.9337
+Epoch 35/40: train=0.00290, hard val PSNR=31.18, SSIM=0.9070, estimated bpp=1.9293
+Epoch 36/40: train=0.00289, hard val PSNR=31.53, SSIM=0.9096, estimated bpp=1.9289
+Epoch 37/40: train=0.00288, hard val PSNR=31.56, SSIM=0.9101, estimated bpp=1.9274
+Epoch 38/40: train=0.00287, hard val PSNR=31.53, SSIM=0.9104, estimated bpp=1.9241
+Epoch 39/40: train=0.00286, hard val PSNR=31.57, SSIM=0.9108, estimated bpp=1.9220
+Epoch 40/40: train=0.00283, hard val PSNR=31.50, SSIM=0.9112, estimated bpp=1.9196
+Run resources: {'device': 'mps', 'training_seconds': 148.25102308299392, 'parameter_count': 195987, 'peak_allocated_gpu_mib': None}
+  payload 1.054 bpp, file 1.366 bpp, 31.54 dB, SSIM 0.9112, 229 of 256 codewords used
+
+rate_weight | lambda=0.01
+Continuous warmup 1/8: training MSE=0.03651
+Continuous warmup 2/8: training MSE=0.01066
+Continuous warmup 3/8: training MSE=0.00673
+Continuous warmup 4/8: training MSE=0.00355
+Continuous warmup 5/8: training MSE=0.00246
+Continuous warmup 6/8: training MSE=0.00233
+Continuous warmup 7/8: training MSE=0.00207
+Continuous warmup 8/8: training MSE=0.00188
+Epoch 1/40: train=0.02293, hard val PSNR=27.95, SSIM=0.8648, estimated bpp=1.9990
+Epoch 2/40: train=0.02199, hard val PSNR=28.30, SSIM=0.8666, estimated bpp=1.9978
+Epoch 3/40: train=0.02184, hard val PSNR=28.52, SSIM=0.8718, estimated bpp=1.9963
+Epoch 4/40: train=0.02171, hard val PSNR=28.77, SSIM=0.8760, estimated bpp=1.9948
+Epoch 5/40: train=0.02160, hard val PSNR=28.92, SSIM=0.8766, estimated bpp=1.9925
+Epoch 6/40: train=0.02152, hard val PSNR=29.07, SSIM=0.8790, estimated bpp=1.9899
+Epoch 7/40: train=0.02146, hard val PSNR=29.19, SSIM=0.8793, estimated bpp=1.9865
+Epoch 8/40: train=0.02140, hard val PSNR=29.37, SSIM=0.8819, estimated bpp=1.9828
+Epoch 9/40: train=0.02131, hard val PSNR=29.50, SSIM=0.8835, estimated bpp=1.9787
+Epoch 10/40: train=0.02121, hard val PSNR=29.66, SSIM=0.8841, estimated bpp=1.9746
+Epoch 11/40: train=0.02113, hard val PSNR=29.66, SSIM=0.8845, estimated bpp=1.9703
+Epoch 12/40: train=0.02106, hard val PSNR=29.80, SSIM=0.8853, estimated bpp=1.9655
+Epoch 13/40: train=0.02102, hard val PSNR=29.47, SSIM=0.8855, estimated bpp=1.9614
+Epoch 14/40: train=0.02095, hard val PSNR=29.95, SSIM=0.8875, estimated bpp=1.9569
+Epoch 15/40: train=0.02082, hard val PSNR=29.83, SSIM=0.8866, estimated bpp=1.9529
+Epoch 16/40: train=0.02079, hard val PSNR=30.14, SSIM=0.8894, estimated bpp=1.9484
+Epoch 17/40: train=0.02071, hard val PSNR=30.20, SSIM=0.8900, estimated bpp=1.9440
+Epoch 18/40: train=0.02064, hard val PSNR=30.24, SSIM=0.8910, estimated bpp=1.9400
+Epoch 19/40: train=0.02060, hard val PSNR=29.69, SSIM=0.8903, estimated bpp=1.9359
+Epoch 20/40: train=0.02054, hard val PSNR=30.28, SSIM=0.8925, estimated bpp=1.9317
+Epoch 21/40: train=0.02048, hard val PSNR=30.43, SSIM=0.8928, estimated bpp=1.9271
+Epoch 22/40: train=0.02044, hard val PSNR=29.98, SSIM=0.8906, estimated bpp=1.9223
+Epoch 23/40: train=0.02039, hard val PSNR=30.26, SSIM=0.8943, estimated bpp=1.9206
+Epoch 24/40: train=0.02034, hard val PSNR=30.40, SSIM=0.8945, estimated bpp=1.9144
+Epoch 25/40: train=0.02031, hard val PSNR=29.97, SSIM=0.8943, estimated bpp=1.9099
+Epoch 26/40: train=0.02029, hard val PSNR=30.52, SSIM=0.8940, estimated bpp=1.9061
+Epoch 27/40: train=0.02022, hard val PSNR=29.73, SSIM=0.8963, estimated bpp=1.9053
+Epoch 28/40: train=0.02016, hard val PSNR=30.40, SSIM=0.8950, estimated bpp=1.8976
+Epoch 29/40: train=0.02009, hard val PSNR=30.48, SSIM=0.8966, estimated bpp=1.8947
+Epoch 30/40: train=0.02008, hard val PSNR=30.41, SSIM=0.8965, estimated bpp=1.8905
+Epoch 31/40: train=0.02002, hard val PSNR=29.94, SSIM=0.8945, estimated bpp=1.8847
+Epoch 32/40: train=0.01996, hard val PSNR=30.63, SSIM=0.8977, estimated bpp=1.8819
+Epoch 33/40: train=0.01991, hard val PSNR=30.49, SSIM=0.8986, estimated bpp=1.8778
+Epoch 34/40: train=0.01992, hard val PSNR=30.38, SSIM=0.8968, estimated bpp=1.8738
+Epoch 35/40: train=0.01988, hard val PSNR=30.42, SSIM=0.8981, estimated bpp=1.8699
+Epoch 36/40: train=0.01986, hard val PSNR=30.59, SSIM=0.8996, estimated bpp=1.8673
+Epoch 37/40: train=0.01976, hard val PSNR=30.41, SSIM=0.8952, estimated bpp=1.8605
+Epoch 38/40: train=0.01973, hard val PSNR=30.46, SSIM=0.9001, estimated bpp=1.8584
+Epoch 39/40: train=0.01968, hard val PSNR=30.60, SSIM=0.9000, estimated bpp=1.8537
+Epoch 40/40: train=0.01959, hard val PSNR=30.61, SSIM=0.8981, estimated bpp=1.8487
+Run resources: {'device': 'mps', 'training_seconds': 137.75931962486356, 'parameter_count': 195987, 'peak_allocated_gpu_mib': None}
+  payload 0.797 bpp, file 1.109 bpp, 30.64 dB, SSIM 0.8988, 162 of 256 codewords used
+
+codebook_size | K=16
+Continuous warmup 1/8: training MSE=0.03651
+Continuous warmup 2/8: training MSE=0.01066
+Continuous warmup 3/8: training MSE=0.00673
+Continuous warmup 4/8: training MSE=0.00355
+Continuous warmup 5/8: training MSE=0.00246
+Continuous warmup 6/8: training MSE=0.00233
+Continuous warmup 7/8: training MSE=0.00207
+Continuous warmup 8/8: training MSE=0.00188
+Epoch 1/40: train=0.00502, hard val PSNR=25.19, SSIM=0.7958, estimated bpp=0.9987
+Epoch 2/40: train=0.00389, hard val PSNR=25.44, SSIM=0.8064, estimated bpp=0.9968
+Epoch 3/40: train=0.00366, hard val PSNR=25.53, SSIM=0.8080, estimated bpp=0.9947
+Epoch 4/40: train=0.00348, hard val PSNR=25.86, SSIM=0.8135, estimated bpp=0.9924
+Epoch 5/40: train=0.00329, hard val PSNR=25.96, SSIM=0.8207, estimated bpp=0.9899
+Epoch 6/40: train=0.00313, hard val PSNR=26.26, SSIM=0.8252, estimated bpp=0.9880
+Epoch 7/40: train=0.00304, hard val PSNR=26.54, SSIM=0.8278, estimated bpp=0.9862
+Epoch 8/40: train=0.00304, hard val PSNR=26.29, SSIM=0.8248, estimated bpp=0.9835
+Epoch 9/40: train=0.00295, hard val PSNR=26.74, SSIM=0.8344, estimated bpp=0.9819
+Epoch 10/40: train=0.00276, hard val PSNR=26.65, SSIM=0.8361, estimated bpp=0.9793
+Epoch 11/40: train=0.00269, hard val PSNR=26.94, SSIM=0.8379, estimated bpp=0.9773
+Epoch 12/40: train=0.00262, hard val PSNR=27.06, SSIM=0.8397, estimated bpp=0.9754
+Epoch 13/40: train=0.00256, hard val PSNR=27.27, SSIM=0.8437, estimated bpp=0.9734
+Epoch 14/40: train=0.00253, hard val PSNR=27.34, SSIM=0.8460, estimated bpp=0.9713
+Epoch 15/40: train=0.00239, hard val PSNR=27.47, SSIM=0.8485, estimated bpp=0.9690
+Epoch 16/40: train=0.00236, hard val PSNR=27.54, SSIM=0.8469, estimated bpp=0.9673
+Epoch 17/40: train=0.00232, hard val PSNR=27.46, SSIM=0.8469, estimated bpp=0.9655
+Epoch 18/40: train=0.00229, hard val PSNR=27.58, SSIM=0.8520, estimated bpp=0.9635
+Epoch 19/40: train=0.00225, hard val PSNR=27.27, SSIM=0.8515, estimated bpp=0.9616
+Epoch 20/40: train=0.00224, hard val PSNR=27.79, SSIM=0.8535, estimated bpp=0.9610
+Epoch 21/40: train=0.00226, hard val PSNR=27.74, SSIM=0.8524, estimated bpp=0.9590
+Epoch 22/40: train=0.00222, hard val PSNR=27.98, SSIM=0.8571, estimated bpp=0.9576
+Epoch 23/40: train=0.00214, hard val PSNR=27.89, SSIM=0.8579, estimated bpp=0.9558
+Epoch 24/40: train=0.00210, hard val PSNR=27.99, SSIM=0.8580, estimated bpp=0.9550
+Epoch 25/40: train=0.00212, hard val PSNR=27.87, SSIM=0.8575, estimated bpp=0.9531
+Epoch 26/40: train=0.00215, hard val PSNR=28.12, SSIM=0.8591, estimated bpp=0.9516
+Epoch 27/40: train=0.00208, hard val PSNR=28.20, SSIM=0.8597, estimated bpp=0.9507
+Epoch 28/40: train=0.00207, hard val PSNR=27.93, SSIM=0.8600, estimated bpp=0.9477
+Epoch 29/40: train=0.00207, hard val PSNR=28.29, SSIM=0.8621, estimated bpp=0.9479
+Epoch 30/40: train=0.00209, hard val PSNR=27.79, SSIM=0.8620, estimated bpp=0.9467
+Epoch 31/40: train=0.00212, hard val PSNR=28.37, SSIM=0.8635, estimated bpp=0.9448
+Epoch 32/40: train=0.00198, hard val PSNR=28.43, SSIM=0.8641, estimated bpp=0.9445
+Epoch 33/40: train=0.00192, hard val PSNR=28.22, SSIM=0.8647, estimated bpp=0.9445
+Epoch 34/40: train=0.00201, hard val PSNR=28.12, SSIM=0.8662, estimated bpp=0.9422
+Epoch 35/40: train=0.00195, hard val PSNR=28.43, SSIM=0.8671, estimated bpp=0.9422
+Epoch 36/40: train=0.00193, hard val PSNR=28.40, SSIM=0.8684, estimated bpp=0.9397
+Epoch 37/40: train=0.00195, hard val PSNR=28.23, SSIM=0.8669, estimated bpp=0.9395
+Epoch 38/40: train=0.00208, hard val PSNR=28.07, SSIM=0.8622, estimated bpp=0.9391
+Epoch 39/40: train=0.00203, hard val PSNR=27.95, SSIM=0.8670, estimated bpp=0.9371
+Epoch 40/40: train=0.00191, hard val PSNR=28.42, SSIM=0.8671, estimated bpp=0.9368
+Run resources: {'device': 'mps', 'training_seconds': 108.34510887507349, 'parameter_count': 191907, 'peak_allocated_gpu_mib': None}
+  payload 0.524 bpp, file 0.836 bpp, 28.52 dB, SSIM 0.8679, 16 of 16 codewords used
+
+codebook_size | K=64
+Continuous warmup 1/8: training MSE=0.03651
+Continuous warmup 2/8: training MSE=0.01066
+Continuous warmup 3/8: training MSE=0.00673
+Continuous warmup 4/8: training MSE=0.00355
+Continuous warmup 5/8: training MSE=0.00246
+Continuous warmup 6/8: training MSE=0.00233
+Continuous warmup 7/8: training MSE=0.00207
+Continuous warmup 8/8: training MSE=0.00188
+Epoch 1/40: train=0.00356, hard val PSNR=27.09, SSIM=0.8407, estimated bpp=1.4991
+Epoch 2/40: train=0.00253, hard val PSNR=27.51, SSIM=0.8469, estimated bpp=1.4978
+Epoch 3/40: train=0.00234, hard val PSNR=27.77, SSIM=0.8539, estimated bpp=1.4966
+Epoch 4/40: train=0.00221, hard val PSNR=27.99, SSIM=0.8578, estimated bpp=1.4953
+Epoch 5/40: train=0.00211, hard val PSNR=28.14, SSIM=0.8622, estimated bpp=1.4937
+Epoch 6/40: train=0.00206, hard val PSNR=28.31, SSIM=0.8643, estimated bpp=1.4922
+Epoch 7/40: train=0.00200, hard val PSNR=28.46, SSIM=0.8650, estimated bpp=1.4903
+Epoch 8/40: train=0.00199, hard val PSNR=28.61, SSIM=0.8686, estimated bpp=1.4888
+Epoch 9/40: train=0.00194, hard val PSNR=28.57, SSIM=0.8710, estimated bpp=1.4869
+Epoch 10/40: train=0.00186, hard val PSNR=28.87, SSIM=0.8709, estimated bpp=1.4856
+Epoch 11/40: train=0.00181, hard val PSNR=29.01, SSIM=0.8726, estimated bpp=1.4839
+Epoch 12/40: train=0.00177, hard val PSNR=29.11, SSIM=0.8747, estimated bpp=1.4822
+Epoch 13/40: train=0.00178, hard val PSNR=28.94, SSIM=0.8772, estimated bpp=1.4806
+Epoch 14/40: train=0.00172, hard val PSNR=29.21, SSIM=0.8768, estimated bpp=1.4790
+Epoch 15/40: train=0.00164, hard val PSNR=29.26, SSIM=0.8801, estimated bpp=1.4771
+Epoch 16/40: train=0.00165, hard val PSNR=29.47, SSIM=0.8803, estimated bpp=1.4764
+Epoch 17/40: train=0.00163, hard val PSNR=29.36, SSIM=0.8812, estimated bpp=1.4746
+Epoch 18/40: train=0.00158, hard val PSNR=29.62, SSIM=0.8835, estimated bpp=1.4727
+Epoch 19/40: train=0.00152, hard val PSNR=29.76, SSIM=0.8842, estimated bpp=1.4721
+Epoch 20/40: train=0.00153, hard val PSNR=29.67, SSIM=0.8870, estimated bpp=1.4693
+Epoch 21/40: train=0.00150, hard val PSNR=29.92, SSIM=0.8861, estimated bpp=1.4688
+Epoch 22/40: train=0.00151, hard val PSNR=29.46, SSIM=0.8875, estimated bpp=1.4671
+Epoch 23/40: train=0.00148, hard val PSNR=30.05, SSIM=0.8892, estimated bpp=1.4644
+Epoch 24/40: train=0.00145, hard val PSNR=30.13, SSIM=0.8885, estimated bpp=1.4638
+Epoch 25/40: train=0.00142, hard val PSNR=30.07, SSIM=0.8895, estimated bpp=1.4621
+Epoch 26/40: train=0.00149, hard val PSNR=30.03, SSIM=0.8901, estimated bpp=1.4602
+Epoch 27/40: train=0.00143, hard val PSNR=30.14, SSIM=0.8889, estimated bpp=1.4591
+Epoch 28/40: train=0.00137, hard val PSNR=30.30, SSIM=0.8920, estimated bpp=1.4565
+Epoch 29/40: train=0.00138, hard val PSNR=30.24, SSIM=0.8931, estimated bpp=1.4553
+Epoch 30/40: train=0.00139, hard val PSNR=30.25, SSIM=0.8928, estimated bpp=1.4541
+Epoch 31/40: train=0.00139, hard val PSNR=30.42, SSIM=0.8940, estimated bpp=1.4533
+Epoch 32/40: train=0.00138, hard val PSNR=30.11, SSIM=0.8935, estimated bpp=1.4516
+Epoch 33/40: train=0.00132, hard val PSNR=30.49, SSIM=0.8952, estimated bpp=1.4498
+Epoch 34/40: train=0.00137, hard val PSNR=30.52, SSIM=0.8951, estimated bpp=1.4481
+Epoch 35/40: train=0.00131, hard val PSNR=30.16, SSIM=0.8938, estimated bpp=1.4485
+Epoch 36/40: train=0.00131, hard val PSNR=30.52, SSIM=0.8963, estimated bpp=1.4456
+Epoch 37/40: train=0.00133, hard val PSNR=30.62, SSIM=0.8974, estimated bpp=1.4449
+Epoch 38/40: train=0.00131, hard val PSNR=30.29, SSIM=0.8957, estimated bpp=1.4440
+Epoch 39/40: train=0.00132, hard val PSNR=30.47, SSIM=0.8967, estimated bpp=1.4429
+Epoch 40/40: train=0.00130, hard val PSNR=30.66, SSIM=0.8983, estimated bpp=1.4396
+Run resources: {'device': 'mps', 'training_seconds': 113.3126595839858, 'parameter_count': 192723, 'peak_allocated_gpu_mib': None}
+  payload 0.828 bpp, file 1.140 bpp, 30.68 dB, SSIM 0.9000, 63 of 64 codewords used
+
+codebook_size | K=256
+Reusing finished run: /Users/slwork/ECE MENG/ECE1512/ProjectB/ECE1512_Student_Project/dnn_compression_notebook/results_part4/runs/K256_lambda0.0001
+  payload 1.098 bpp, file 1.410 bpp, 31.63 dB, SSIM 0.9119, 236 of 256 codewords used
+
+codebook_size | K=1024
+Continuous warmup 1/8: training MSE=0.03651
+Continuous warmup 2/8: training MSE=0.01066
+Continuous warmup 3/8: training MSE=0.00673
+Continuous warmup 4/8: training MSE=0.00355
+Continuous warmup 5/8: training MSE=0.00246
+Continuous warmup 6/8: training MSE=0.00233
+Continuous warmup 7/8: training MSE=0.00207
+Continuous warmup 8/8: training MSE=0.00188
+Epoch 1/40: train=0.00293, hard val PSNR=28.32, SSIM=0.8701, estimated bpp=2.4993
+Epoch 2/40: train=0.00205, hard val PSNR=28.76, SSIM=0.8739, estimated bpp=2.4981
+Epoch 3/40: train=0.00193, hard val PSNR=29.01, SSIM=0.8780, estimated bpp=2.4971
+Epoch 4/40: train=0.00183, hard val PSNR=29.28, SSIM=0.8831, estimated bpp=2.4966
+Epoch 5/40: train=0.00174, hard val PSNR=29.49, SSIM=0.8856, estimated bpp=2.4956
+Epoch 6/40: train=0.00169, hard val PSNR=29.57, SSIM=0.8876, estimated bpp=2.4943
+Epoch 7/40: train=0.00164, hard val PSNR=29.79, SSIM=0.8899, estimated bpp=2.4931
+Epoch 8/40: train=0.00161, hard val PSNR=30.00, SSIM=0.8926, estimated bpp=2.4914
+Epoch 9/40: train=0.00154, hard val PSNR=30.11, SSIM=0.8936, estimated bpp=2.4899
+Epoch 10/40: train=0.00150, hard val PSNR=30.20, SSIM=0.8953, estimated bpp=2.4890
+Epoch 11/40: train=0.00146, hard val PSNR=30.43, SSIM=0.8966, estimated bpp=2.4869
+Epoch 12/40: train=0.00142, hard val PSNR=30.45, SSIM=0.8982, estimated bpp=2.4841
+Epoch 13/40: train=0.00140, hard val PSNR=30.69, SSIM=0.9003, estimated bpp=2.4821
+Epoch 14/40: train=0.00138, hard val PSNR=30.82, SSIM=0.9018, estimated bpp=2.4811
+Epoch 15/40: train=0.00131, hard val PSNR=30.77, SSIM=0.9043, estimated bpp=2.4794
+Epoch 16/40: train=0.00130, hard val PSNR=31.01, SSIM=0.9053, estimated bpp=2.4781
+Epoch 17/40: train=0.00128, hard val PSNR=31.12, SSIM=0.9061, estimated bpp=2.4759
+Epoch 18/40: train=0.00126, hard val PSNR=31.17, SSIM=0.9063, estimated bpp=2.4743
+Epoch 19/40: train=0.00123, hard val PSNR=31.31, SSIM=0.9078, estimated bpp=2.4719
+Epoch 20/40: train=0.00123, hard val PSNR=31.42, SSIM=0.9083, estimated bpp=2.4707
+Epoch 21/40: train=0.00121, hard val PSNR=31.35, SSIM=0.9092, estimated bpp=2.4698
+Epoch 22/40: train=0.00122, hard val PSNR=31.47, SSIM=0.9099, estimated bpp=2.4681
+Epoch 23/40: train=0.00118, hard val PSNR=31.57, SSIM=0.9105, estimated bpp=2.4656
+Epoch 24/40: train=0.00119, hard val PSNR=31.56, SSIM=0.9113, estimated bpp=2.4645
+Epoch 25/40: train=0.00116, hard val PSNR=31.67, SSIM=0.9122, estimated bpp=2.4622
+Epoch 26/40: train=0.00120, hard val PSNR=31.46, SSIM=0.9111, estimated bpp=2.4612
+Epoch 27/40: train=0.00118, hard val PSNR=31.64, SSIM=0.9126, estimated bpp=2.4576
+Epoch 28/40: train=0.00112, hard val PSNR=31.74, SSIM=0.9138, estimated bpp=2.4566
+Epoch 29/40: train=0.00113, hard val PSNR=31.83, SSIM=0.9143, estimated bpp=2.4564
+Epoch 30/40: train=0.00115, hard val PSNR=31.71, SSIM=0.9139, estimated bpp=2.4536
+Epoch 31/40: train=0.00116, hard val PSNR=31.91, SSIM=0.9147, estimated bpp=2.4522
+Epoch 32/40: train=0.00113, hard val PSNR=31.87, SSIM=0.9156, estimated bpp=2.4511
+Epoch 33/40: train=0.00110, hard val PSNR=32.03, SSIM=0.9167, estimated bpp=2.4498
+Epoch 34/40: train=0.00113, hard val PSNR=32.09, SSIM=0.9170, estimated bpp=2.4491
+Epoch 35/40: train=0.00108, hard val PSNR=32.02, SSIM=0.9169, estimated bpp=2.4448
+Epoch 36/40: train=0.00108, hard val PSNR=31.96, SSIM=0.9170, estimated bpp=2.4431
+Epoch 37/40: train=0.00108, hard val PSNR=32.17, SSIM=0.9180, estimated bpp=2.4438
+Epoch 38/40: train=0.00107, hard val PSNR=32.13, SSIM=0.9187, estimated bpp=2.4426
+Epoch 39/40: train=0.00107, hard val PSNR=32.03, SSIM=0.9191, estimated bpp=2.4427
+Epoch 40/40: train=0.00104, hard val PSNR=32.24, SSIM=0.9199, estimated bpp=2.4385
+Run resources: {'device': 'mps', 'training_seconds': 194.36074087535962, 'parameter_count': 209043, 'peak_allocated_gpu_mib': None}
+  payload 1.410 bpp, file 1.724 bpp, 32.16 dB, SSIM 0.9193, 790 of 1024 codewords used
+
+Saved results to /Users/slwork/ECE MENG/ECE1512/ProjectB/ECE1512_Student_Project/dnn_compression_notebook/results_part4

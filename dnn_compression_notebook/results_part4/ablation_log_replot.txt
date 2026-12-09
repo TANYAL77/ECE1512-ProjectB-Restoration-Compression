@@ -1,0 +1,52 @@
+Device: mps
+Held-out test crops: 256
+JPEG Q1: payload 0.281 bpp, file 1.501 bpp, 21.11 dB, SSIM 0.5598
+JPEG Q10: payload 0.534 bpp, file 1.755 bpp, 26.79 dB, SSIM 0.7651
+JPEG Q20: payload 0.818 bpp, file 2.039 bpp, 29.48 dB, SSIM 0.8325
+JPEG Q30: payload 1.062 bpp, file 2.283 bpp, 30.86 dB, SSIM 0.8640
+JPEG Q50: payload 1.458 bpp, file 2.679 bpp, 32.46 dB, SSIM 0.8954
+JPEG Q70: payload 1.976 bpp, file 3.197 bpp, 34.12 dB, SSIM 0.9192
+JPEG Q90: payload 3.748 bpp, file 4.968 bpp, 37.47 dB, SSIM 0.9563
+
+rate_weight | lambda=0
+Reusing finished run: /Users/slwork/ECE MENG/ECE1512/ProjectB/ECE1512_Student_Project/dnn_compression_notebook/results_part4/runs/K256_lambda0
+  payload 1.117 bpp, file 1.429 bpp, 31.68 dB, SSIM 0.9116, 238 of 256 codewords used
+
+rate_weight | lambda=0.0001
+Reusing finished run: /Users/slwork/ECE MENG/ECE1512/ProjectB/ECE1512_Student_Project/dnn_compression_notebook/results_part4/runs/K256_lambda0.0001
+  payload 1.098 bpp, file 1.410 bpp, 31.63 dB, SSIM 0.9119, 236 of 256 codewords used
+
+rate_weight | lambda=0.001
+Reusing finished run: /Users/slwork/ECE MENG/ECE1512/ProjectB/ECE1512_Student_Project/dnn_compression_notebook/results_part4/runs/K256_lambda0.001
+  payload 1.054 bpp, file 1.366 bpp, 31.54 dB, SSIM 0.9112, 229 of 256 codewords used
+
+rate_weight | lambda=0.01
+Reusing finished run: /Users/slwork/ECE MENG/ECE1512/ProjectB/ECE1512_Student_Project/dnn_compression_notebook/results_part4/runs/K256_lambda0.01
+  payload 0.797 bpp, file 1.109 bpp, 30.64 dB, SSIM 0.8988, 162 of 256 codewords used
+
+codebook_size | K=16
+Reusing finished run: /Users/slwork/ECE MENG/ECE1512/ProjectB/ECE1512_Student_Project/dnn_compression_notebook/results_part4/runs/K16_lambda0.0001
+  payload 0.524 bpp, file 0.836 bpp, 28.52 dB, SSIM 0.8679, 16 of 16 codewords used
+
+codebook_size | K=64
+Reusing finished run: /Users/slwork/ECE MENG/ECE1512/ProjectB/ECE1512_Student_Project/dnn_compression_notebook/results_part4/runs/K64_lambda0.0001
+  payload 0.828 bpp, file 1.140 bpp, 30.68 dB, SSIM 0.9000, 63 of 64 codewords used
+
+codebook_size | K=256
+Reusing finished run: /Users/slwork/ECE MENG/ECE1512/ProjectB/ECE1512_Student_Project/dnn_compression_notebook/results_part4/runs/K256_lambda0.0001
+  payload 1.098 bpp, file 1.410 bpp, 31.63 dB, SSIM 0.9119, 236 of 256 codewords used
+
+codebook_size | K=1024
+Reusing finished run: /Users/slwork/ECE MENG/ECE1512/ProjectB/ECE1512_Student_Project/dnn_compression_notebook/results_part4/runs/K1024_lambda0.0001
+  payload 1.410 bpp, file 1.724 bpp, 32.16 dB, SSIM 0.9193, 790 of 1024 codewords used
+Reusing finished run: /Users/slwork/ECE MENG/ECE1512/ProjectB/ECE1512_Student_Project/dnn_compression_notebook/results_part4/runs/K256_lambda0.0001
+Codeword usage, lambda=0: most frequent codeword 6.6% of all indices, 40 codewords cover half, 238 of 256 used
+Codeword usage, lambda=0.0001: most frequent codeword 12.6% of all indices, 39 codewords cover half, 236 of 256 used
+Codeword usage, lambda=0.001: most frequent codeword 8.3% of all indices, 27 codewords cover half, 229 of 256 used
+Codeword usage, lambda=0.01: most frequent codeword 12.2% of all indices, 7 codewords cover half, 162 of 256 used
+Codeword usage, K=16: most frequent codeword 26.5% of all indices, 3 codewords cover half, 16 of 16 used
+Codeword usage, K=64: most frequent codeword 13.2% of all indices, 11 codewords cover half, 63 of 64 used
+Codeword usage, K=256: most frequent codeword 12.6% of all indices, 39 codewords cover half, 236 of 256 used
+Codeword usage, K=1024: most frequent codeword 10.0% of all indices, 89 codewords cover half, 790 of 1024 used
+
+Saved results to /Users/slwork/ECE MENG/ECE1512/ProjectB/ECE1512_Student_Project/dnn_compression_notebook/results_part4

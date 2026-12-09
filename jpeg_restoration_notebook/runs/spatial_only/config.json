@@ -1,0 +1,23 @@
+{
+  "train_dir": "/Users/slwork/ECE MENG/ECE1512/ProjectB/ECE1512_Student_Project/data_1um_bicubic/train",
+  "val_dir": "/Users/slwork/ECE MENG/ECE1512/ProjectB/ECE1512_Student_Project/data_1um_bicubic/val",
+  "test_dir": "/Users/slwork/ECE MENG/ECE1512/ProjectB/ECE1512_Student_Project/data_1um_bicubic/test",
+  "epochs": 10,
+  "batch_size": 16,
+  "patch_size": 256,
+  "eval_patch_size": 256,
+  "channels": 32,
+  "depth": 5,
+  "qualities": [
+    10,
+    20,
+    30,
+    40,
+    50
+  ],
+  "lr": 0.0002,
+  "num_workers": 0,
+  "seed": 42,
+  "lambda_freq": 0.0,
+  "out_dir": "runs/spatial_only"
+}

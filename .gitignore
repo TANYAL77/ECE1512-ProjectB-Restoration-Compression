@@ -1,0 +1,14 @@
+# dataset (downloaded separately, about 2.1 GB)
+data_1um_bicubic/
+
+# Python cache
+__pycache__/
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# split manifest: it stores the absolute data path of the machine that created it,
+# and the provided data.py rejects a manifest from another path. It is rebuilt on
+# the first run from the sorted file names, so the splits stay the same.
+dnn_compression_notebook/runs/shared_data_splits.json

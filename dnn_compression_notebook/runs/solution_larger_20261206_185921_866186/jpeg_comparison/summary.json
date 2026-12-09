@@ -1,0 +1,77 @@
+{
+  "metrics": [
+    {
+      "method": "DNN",
+      "images": 256,
+      "actual_bpp": 1.0977554321289062,
+      "mean_psnr": 31.63132955133915,
+      "mean_ssim": 0.9119053578469902,
+      "estimated_bpp": 1.9480095342732966
+    },
+    {
+      "method": "JPEG Q1",
+      "images": 256,
+      "actual_bpp": 1.5012588500976562,
+      "mean_psnr": 21.11229743808508,
+      "mean_ssim": 0.5599161256104708,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q10",
+      "images": 256,
+      "actual_bpp": 1.7551345825195312,
+      "mean_psnr": 26.78854823857546,
+      "mean_ssim": 0.7651078396011144,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q20",
+      "images": 256,
+      "actual_bpp": 2.0388717651367188,
+      "mean_psnr": 29.47645888477564,
+      "mean_ssim": 0.8325655267108232,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q30",
+      "images": 256,
+      "actual_bpp": 2.2830886840820312,
+      "mean_psnr": 30.85675422102213,
+      "mean_ssim": 0.864021911052987,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q50",
+      "images": 256,
+      "actual_bpp": 2.6785125732421875,
+      "mean_psnr": 32.46142566949129,
+      "mean_ssim": 0.8953685509040952,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q70",
+      "images": 256,
+      "actual_bpp": 3.1971054077148438,
+      "mean_psnr": 34.115635111927986,
+      "mean_ssim": 0.9191910703666508,
+      "estimated_bpp": null
+    },
+    {
+      "method": "JPEG Q90",
+      "images": 256,
+      "actual_bpp": 4.96832275390625,
+      "mean_psnr": 37.4748997092247,
+      "mean_ssim": 0.95628208713606,
+      "estimated_bpp": null
+    }
+  ],
+  "used_codewords": 236,
+  "dnn_coding_modes": {
+    "zlib": 13,
+    "arithmetic-left": 102,
+    "arithmetic-up": 141
+  },
+  "codebook_size": 256,
+  "jpeg_subsampling": 0,
+  "rate_definition": "DNN: compressed latent payload bytes only; JPEG: complete JPEG file bytes; shared model excluded"
+}

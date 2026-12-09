@@ -1,0 +1,6 @@
+{
+  "device": "mps",
+  "training_seconds": 127.98870766721666,
+  "parameter_count": 195987,
+  "peak_allocated_gpu_mib": null
+}
