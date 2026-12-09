@@ -2,7 +2,7 @@
 
 Author: Shanni Li (1007623886)
 
-Repository: [GITHUB LINK PLACEHOLDER]
+Repository: https://github.com/TANYAL77/ECE1512-ProjectB-Restoration-Compression
 
 This repository contains the code for ECE1512 Project B. Part 1 trains a residual CNN
 that restores JPEG-compressed images. Part 2 trains a learned image codec with soft
